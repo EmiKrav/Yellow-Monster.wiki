@@ -1,5 +1,5 @@
 # Description
-2D comedic horror animation about a yellow duck.
+2D comedic horror vector animation about a yellow duck.
 
 Made with Adobe Animate.
 
